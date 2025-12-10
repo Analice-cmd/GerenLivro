@@ -1,7 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap');
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Nunito", Arial, sans-serif;
     margin: 0;
-    background: #F6CFC9; /* rosinha claro */
+    background: #F6CFC9;
+    color: #4a4a4a;
+
 }
 
 header {
@@ -10,10 +13,18 @@ header {
     display: flex;
     align-items: center;
     gap: 20px;
+    border-bottom: 2px solid #D67A74;
+    position: relative;
+
 }
  
 header h1 {
+    position: absolute;
+    left: 40%;  
     margin: 0;
+    color: #D67A74;
+    font-weight: 600;
+    text-align: center;
 }
 
 .botaoVoltar {
@@ -25,8 +36,14 @@ header h1 {
     border-radius: 5px;
 }
 
+.botaoVoltar:hover {
+    background: #d78cb2;
+}
 main {
     padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
 }
 
 #areaCapa {
@@ -38,10 +55,47 @@ main {
     width: 180px;
     height: auto;
     border-radius: 10px;
+    border: 1px solid #D67A74;
+
+}
+#infoLivro {
+    text-align: center; 
+    font-size: 14px;
 }
 
 #infoLivro p {
-    margin: 10px 0;
+    margin: 4px 0;
+    padding: 4px 0;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #D67A74;
+    display: flex;
+    gap: 6px;
+    flex-wrap: nowrap; 
+}
+#infoLivro span {
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+
+#detStatus {
+    width: 150px;
+    padding: 6px;
+    border: 2px solid #ffc9dd;
+    border-radius: 10px;
+    background: white;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+#botaoSalvar,
+#botaoExcluir {
+    display: block;
+    margin: 10px auto; 
+    display: inline-block;
+    margin: 10px 5px; 
 }
 
 #botaoSalvar {
@@ -52,4 +106,20 @@ main {
     padding: 10px 20px;
     cursor: pointer;
     border-radius: 6px;
+}
+#botaoSalvar:hover {
+    background: #d78cb2;
+}
+#botaoExcluir {
+    background: #d67a74;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+#botaoExcluir:hover {
+    background: #c36761;
 }

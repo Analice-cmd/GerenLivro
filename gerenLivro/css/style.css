@@ -1,13 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap');
 body {
-    font-family: Arial;
+    font-family:  "Nunito", Arial, sans-serif;
     background: #F6CFC9;
     margin: 0;
+    color: #4a4a4a;
+
 }
 
 header, footer {
     background: #F8E9E5;
     padding: 20px;
     text-align: center;
+    border-bottom: 2px solid #D67A74;
+}
+footer {
+    border-top: 2px solid #D67A74;
+    border-bottom: none;
+}
+
+header h1 {
+    margin: 0;
+    color: #D67A74; 
+    font-weight: 600;
+}
+
+header input {
+    margin-top: 15px;
+    width: 80%;
+    max-width: 500px;
+    padding: 10px;
+    border: 1px solid #D67A74;
+    border-radius: 12px;
+    background: #fff;
+    font-size: 15px;
 }
 a.botaoVoltar,
 a.botaoFooter {
@@ -30,7 +55,10 @@ a.botaoFooter:hover {
 main {
     padding: 20px; 
 }
-
+h2 {
+    color: #D67A74;
+    font-weight: 600;
+}
 .caixa {
     display: flex;
     flex-wrap: wrap;     
@@ -38,6 +66,8 @@ main {
     background: #F8E9E5;
     padding: 15px;
     border-radius: 10px;
+    border: 2px solid #D67A74;
+
     
 }
 
@@ -47,4 +77,6 @@ main {
     padding: 10px;
     border-radius: 8px;
     margin-bottom: 10px;
+    border: 1px solid #D67A74;
+
 }
