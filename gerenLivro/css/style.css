@@ -1,0 +1,50 @@
+body {
+    font-family: Arial;
+    background: #F6CFC9;
+    margin: 0;
+}
+
+header, footer {
+    background: #F8E9E5;
+    padding: 20px;
+    text-align: center;
+}
+a.botaoVoltar,
+a.botaoFooter {
+    display: inline-block;
+    padding: 10px 14px;
+    margin-top: 15px;
+    border-radius: 8px;
+    background: #D67A74;
+    color: white;
+    text-decoration: none;
+    font-family: Arial;
+}
+
+a.botaoVoltar:hover,
+a.botaoFooter:hover {
+    background: #c36761;
+}
+
+
+main {
+    padding: 20px; 
+}
+
+.caixa {
+    display: flex;
+    flex-wrap: wrap;     
+    gap: 20px;           
+    background: #F8E9E5;
+    padding: 15px;
+    border-radius: 10px;
+    
+}
+
+.item {
+    background: white;
+    width: 300px;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Livro</title>
+    <link rel="stylesheet" href="css/cadastrar.css">
+    
+</head>
+
+<body onload="carregarCadastro()">
+
+    <header>
+        <h1>Cadastrar Livro</h1>
+    </header>
+
+    <main>
+
+        <div class="caixa"> 
+
+            <label for="campoTitulo">Título do Livro:</label>
+            <input id="campoTitulo" type="text">
+
+            <label for="campoAutor">Autor:</label>
+            <input id="campoAutor" type="text">
+
+            <label for="campoStatus">Status:</label>
+            <select id="campoStatus">
+                <option>Quero ler</option>
+                <option>Lendo</option>
+                <option>Lido</option>
+            </select>
+
+            <label>Ano:</label>
+            <input id="campoAno" type="number">
+
+            <label>Gênero:</label>
+            <input id="campoGenero" type="text">
+
+            <label>Sinopse:</label>
+            <textarea id="campoSinopse"></textarea>
+
+            <label for="campoCapa">Capa do Livro:</label>
+            <input id="campoCapa" type="file" accept="image/*">
+
+
+
+            <!-- Botão salvar (JS) -->
+            <button onclick="salvarCadastro()">Salvar</button>
+            <button onclick="voltar()">Voltar</button>
+
+        
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Gerenciador de Livros</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/cadastrar.js"></script>
+
+</body>
+
+</html>
+

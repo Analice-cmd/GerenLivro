@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Livro</title>
+    <link rel="stylesheet" href="css/detalhes.css">
+</head>
+
+<body onload="carregarDetalhes()">
+
+    <header>
+        <button onclick="voltar()" class="botaoVoltar">Voltar</button>
+        <h1>Detalhes do Livro</h1>
+    </header>
+
+    <main>
+
+        <div id="areaCapa"> 
+            <img id="capaLivro" src="" alt="Capa do Livro">
+        </div>
+
+        <div id="infoLivro">
+
+            <p><strong>Título:</strong> <span id="detTitulo"></span></p>
+
+            <p><strong>Autor:</strong> <span id="detAutor"></span></p>
+
+            <p><strong>Status:</strong></p>
+            <select id="detStatus">
+                <option>Quero ler</option>
+                <option>Lendo</option>
+                <option>Lido</option>
+            </select>
+
+            <p><strong>Ano:</strong> <span id="detAno"></span></p>
+
+            <p><strong>Gênero:</strong> <span id="detGenero"></span></p>
+
+            <p><strong>Sinopse:</strong></p>
+            <p id="detSinopse"></p>
+
+            <button id="botaoSalvar" onclick="salvarAlteracoes()">Salvar Alterações</button>
+            <button onclick="apagarLivro()" id="botaoExcluir">Excluir Livro</button>
+
+        </div>
+
+    </main>
+
+    <script src="js/detalhes.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

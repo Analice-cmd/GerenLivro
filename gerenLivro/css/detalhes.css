@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: #F6CFC9; /* rosinha claro */
+}
+
+header {
+    background: #F8E9E5;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+ 
+header h1 {
+    margin: 0;
+}
+
+.botaoVoltar {
+    background: #D67A74;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+main {
+    padding: 20px;
+}
+
+#areaCapa {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#capaLivro {
+    width: 180px;
+    height: auto;
+    border-radius: 10px;
+}
+
+#infoLivro p {
+    margin: 10px 0;
+}
+
+#botaoSalvar {
+    margin-top: 20px;
+    background: #D67A74;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 6px;
+}

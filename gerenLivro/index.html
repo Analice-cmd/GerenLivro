@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Minha Estante</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="carregarPagina()"> 
+
+    <header>
+        <h1>Minha Estante</h1>
+        <input id="campoBusca" type="text" placeholder="Pesquisar por título ou autor" oninput="montarEstante()">
+    </header>
+
+    <main>
+
+        <h2>Estante</h2>
+        <div id="estante" class="caixa"></div>
+
+        <h2>Sugestões</h2>
+        <div id="sugestoes" class="caixa"></div>
+
+    </main>
+
+    <footer>
+        <p>Gerenciador de Livros</p>
+
+        <a href="cadastrar.html" class="botaoFooter">Cadastrar Livro</a>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/index.js"></script>
+
+</body>
+</html>

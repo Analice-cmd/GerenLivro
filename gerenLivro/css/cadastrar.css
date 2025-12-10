@@ -1,0 +1,62 @@
+body {
+    font-family: Arial;
+    background: #F6CFC9;
+    margin: 0;
+}
+
+header, footer {
+    background: #F8E9E5;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+}
+
+.caixa {
+    background: #F8E9E5;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border-radius: 8px;
+    border: 1px solid #888;
+}
+
+button {
+    padding: 10px 14px;
+    margin-top: 15px;
+    margin-right: 10px;
+    border: none;
+background: #D67A74;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* botão voltar disfarçado */
+.botaoVoltar {
+    display: inline-block;
+    padding: 10px 14px;
+    margin-top: 15px;
+    border-radius: 8px;
+    background: #D67A74;
+    color: white;
+text-decoration: none;
+    font-family: Arial;
+}
+
+.botaoVoltar:hover {
+    background: #c36761;
+}
