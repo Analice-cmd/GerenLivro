@@ -10,17 +10,17 @@ body {
 header {
     background: #F8E9E5;
     padding: 10px;
-    display: flex;
-    align-items: center;
-    gap: 20px;
+    display: flex;/* Define o header como um container flexível, permitindo alinhamento fácil dos elementos internos. */
+    align-items: center; /* Alinha verticalmente os itens ao centro dentro do header. */
+    gap: 20px; /* Espaço horizontal entre os elementos dentro do header. */
     border-bottom: 2px solid #D67A74;
-    position: relative;
+    position: relative; /* Necessário para posicionamento absoluto do título dentro do header. */
 
 }
  
 header h1 {
-    position: absolute;
-    left: 40%;  
+    position: absolute; /* Permite posicionar o título exatamente no local desejado. */
+    left: 40%;  /* Centraliza o título horizontalmente no header em 40% da pag */
     margin: 0;
     color: #D67A74;
     font-weight: 600;
@@ -32,34 +32,34 @@ header h1 {
     color: white;
     border: none;
     padding: 8px 15px;
-    cursor: pointer;
+    cursor: pointer;/* Muda o cursor para indicar que é clicável. */
     border-radius: 5px;
 }
 
 .botaoVoltar:hover {
-    background: #d78cb2;
+    background: #d78cb2;/* Cor diferente quando passa o mouse. */
 }
 main {
     padding: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
+    display: flex; /* Flexbox para organizar os elementos dentro do main. */
+    flex-direction: column; /* Organiza os elementos em coluna, um abaixo do outro. */
+    gap: 25px;/* Espaço vertical entre os elementos dentro do main. */
 }
 
 #areaCapa {
-    text-align: center;
-    margin-bottom: 20px;
+    text-align: center;/* Centraliza o conteúdo, como a imagem da capa. */
+    margin-bottom: 20px;/* Espaço abaixo da área da capa. */
 }
 
 #capaLivro {
-    width: 180px;
+    width: 200px;
     height: auto;
     border-radius: 10px;
     border: 1px solid #D67A74;
 
 }
 #infoLivro {
-    text-align: center; 
+    text-align: center;  /* Centraliza o texto com informações do livro. */
     font-size: 14px;
 }
 
@@ -70,12 +70,13 @@ main {
     padding: 20px;
     border-radius: 14px;
     border: 1px solid #D67A74;
-    display: flex;
-    gap: 6px;
-    flex-wrap: nowrap; 
+    display: flex; /* Flexbox para organizar elementos internos horizontalmente. */
+    gap: 6px; /*Espaço entre elementos dentro do parágrafo. */
+    flex-wrap: nowrap;/* Impede quebra de linha dentro do parágrafo. */
+
 }
 #infoLivro span {
-    white-space: nowrap;
+    white-space: nowrap; /* Evita quebra de linha para os spans dentro dos parágrafos. */
     font-size: 14px;
 }
 
@@ -92,8 +93,6 @@ main {
 
 #botaoSalvar,
 #botaoExcluir {
-    display: block;
-    margin: 10px auto; 
     display: inline-block;
     margin: 10px 5px; 
 }
@@ -108,7 +107,7 @@ main {
     border-radius: 6px;
 }
 #botaoSalvar:hover {
-    background: #d78cb2;
+    background: #d78cb2;/* Cor diferente quando passa o mouse. */
 }
 #botaoExcluir {
     background: #d67a74;
@@ -121,5 +120,5 @@ main {
 }
 
 #botaoExcluir:hover {
-    background: #c36761;
+    background: #c36761;/* Cor diferente quando passa o mouse. */
 }

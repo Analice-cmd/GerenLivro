@@ -2,56 +2,55 @@
 body {
     font-family: "Nunito", Arial, sans-serif;
     background: #F6CFC9;
-    color: #4a4a4a;
+    color: #4a4a4a;/* Cor do texto padrão */
     margin: 0;
 }
 
 header, footer {
     background: #F8E9E5;
     padding: 20px;
-    text-align: center;
-    border-bottom: 2px solid #D67A74;
+    text-align: center;/* Centraliza o conteúdo dentro do header e footer. */
+    border-bottom: 2px solid #D67A74;/* Borda rosinha embaixo do header */
 
 }
 
 header {
-    display: flex;
-    gap: 20px;
-    position: relative;
-
+    display: flex; /* Flexbox para alinhar elementos dentro do header. */
+    gap: 20px; /* Espaço horizontal entre elementos dentro do header. */
+    position: relative; /* Necessário para posicionamento absoluto do título h1 dentro do header. */
 }
 footer {
-    border-top: 2px solid #D67A74;
-    border-bottom: none;
+    border-top: 2px solid #D67A74;/* Borda rosinha emcima do footer. */
+    border-bottom: none;/* Remove a borda inferior do footer. */
 }
 header h1 {
-     position: absolute;
-    left: 40%;  
+    position: absolute;/* Permite posicionar o título exatamente no local desejado. */
+    left: 40%;  /* Centraliza o título horizontalmente no header em 40% da pag */
     margin: 20px;
     font-weight: 600;
     color: #D67A74;
-    text-align: center;
+    text-align: center;/* Centraliza o texto do título. */
 
 }
 
 .botaoVoltar {
-    display: inline-block;
+    display: inline-block; /* Permite que o botão tenha padding e margin sem quebrar o layout. */
     padding: 10px 14px;
     border-radius: 8px;
     background: #D67A74;
     color: white;
-    text-decoration: none;
+    text-decoration: none;/* Remove sublinhado do link. */
     font-family: Arial;
 }
 
 .botaoVoltar:hover {
-    background: #c36761;
+    background: #c36761;/* Cor diferente quando passa o mouse. */
 }
 
 main {
     padding: 20px;
-    display: flex;
-    justify-content: center;
+    display: flex; /* Flexbox para organizar o conteúdo dentro do main. */
+    justify-content: center; /* Centraliza horizontalmente o conteúdo do main. */
 }
 
 .caixa {
@@ -59,13 +58,13 @@ main {
     padding: 20px;
     border-radius: 12px;
     width: 80%;
-    border: #D67A74 1px solid;
+    border: #D67A74 1px solid;/* Borda rosinha ao redor da caixa. */
 }
 
 label {
-    display: block;
-    margin-top: 12px;
-    font-weight: bold;
+    display: block; /* Faz com que cada label ocupe uma linha inteira. */
+    margin-top: 12px; /* Espaçamento acima de cada label. */
+    font-weight: bold;/* Deixa o texto do label em negrito. */
 }
 
 input, select {
@@ -78,15 +77,15 @@ input, select {
 textarea {
     height: 100px;
     width: 100%;
-    resize: none;
+    resize: none;  /* Impede que o usuário redimensione a textarea. */
 }
 
 button {
     padding: 10px 14px;
-    margin-top: 15px;
-    margin-right: 10px;
+    margin-top: 15px;/* Espaço acima do botão. */
+    margin-right: 10px;  /* Espaço à direita do botão quando houver outros botões lado a lado. */
     border: none;
-background: #D67A74;
+    background: #D67A74;
     color: white;
     border-radius: 8px;
     cursor: pointer;

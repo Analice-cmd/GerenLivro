@@ -1,33 +1,33 @@
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap');/* Importa a fonte "Nunito" do Google Fonts */
 body {
-    font-family:  "Nunito", Arial, sans-serif;
+    font-family:  "Nunito", Arial, sans-serif; /*Se Nunito não carregar, usa Arial ou sans-serif. */
     background: #F6CFC9;
     margin: 0;
-    color: #4a4a4a;
+    color: #4a4a4a;/* Cor do texto padrão */
 
 }
 
 header, footer {
     background: #F8E9E5;
     padding: 20px;
-    text-align: center;
-    border-bottom: 2px solid #D67A74;
+    text-align: center;/* Centraliza o conteúdo dentro do header e footer. */
+    border-bottom: 2px solid #D67A74;/* Borda rosinha embaixo do header */
 }
 footer {
-    border-top: 2px solid #D67A74;
-    border-bottom: none;
+    border-top: 2px solid #D67A74; /* Borda rosinha emcima do footer. */
+    border-bottom: none; /* Remove a borda inferior do footer. */
 }
 
 header h1 {
     margin: 0;
     color: #D67A74; 
-    font-weight: 600;
+    font-weight: 800; /* Deixa o título mais forte */
 }
 
 header input {
-    margin-top: 15px;
-    width: 80%;
-    max-width: 500px;
+    margin-top: 15px; /* Espaço acima do campo de busca. */
+    width: 80%;/* Largura do campo de busca */
+    max-width: 500px;/* Largura máxima do campo de busca */
     padding: 10px;
     border: 1px solid #D67A74;
     border-radius: 12px;
@@ -36,19 +36,19 @@ header input {
 }
 a.botaoVoltar,
 a.botaoFooter {
-    display: inline-block;
+    display: inline-block; /* Permite que o link seja tratado como botão com padding. */
     padding: 10px 14px;
     margin-top: 15px;
     border-radius: 8px;
     background: #D67A74;
     color: white;
-    text-decoration: none;
+    text-decoration: none; /* Remove sublinhado do link. */
     font-family: Arial;
 }
 
 a.botaoVoltar:hover,
 a.botaoFooter:hover {
-    background: #c36761;
+    background: #c36761;/* Cor diferente quando passa o mouse. */
 }
 
 
@@ -60,9 +60,9 @@ h2 {
     font-weight: 600;
 }
 .caixa {
-    display: flex;
-    flex-wrap: wrap;     
-    gap: 20px;           
+    display: flex; /* Usa flexbox para organizar os itens dentro da caixa. */
+    flex-wrap: wrap; /* Permite que os itens que não cabem em uma linha quebrem para a próxima. */   
+    gap: 20px; /* Espaço entre os itens. */          
     background: #F8E9E5;
     padding: 15px;
     border-radius: 10px;
@@ -76,7 +76,7 @@ h2 {
     width: 300px;
     padding: 10px;
     border-radius: 8px;
-    margin-bottom: 10px;
+    margin-bottom: 10px; /* Espaço entre os itens verticalmente. */
     border: 1px solid #D67A74;
 
 }

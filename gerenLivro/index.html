@@ -6,32 +6,38 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body onload="carregarPagina()"> 
+<body onload="carregarPagina()"> <!-- Quando a página terminar de carregar, a função carregarPagina() é executada -->
 
     <header>
-        <h1>Minha Estante</h1>
+        <h1>Minha Estante</h1>  <!-- Título principal exibido no topo da página -->
+        <!-- Campo de busca que filtra livros por título ou autor -->
+        <!-- oninput chama montarEstante() sempre que o usuário digita algo -->
         <input id="campoBusca" type="text" placeholder="Pesquisar por título ou autor" oninput="montarEstante()">
     </header>
 
-    <main>
+    <main>    <!-- Área principal da página -->
 
-        <h2>Estante</h2>
-        <div id="estante" class="caixa"></div>
 
-        <h2>Sugestões</h2>
-        <div id="sugestoes" class="caixa"></div>
+        <h2>Estante</h2><!-- Título da seção onde aparecem os livros cadastrados -->
+        <div id="estante" class="caixa"></div><!-- Este div será preenchido dinamicamente pelo JavaScript com os livros -->
+
+
+        <h2>Sugestões</h2> <!-- Título da seção de sugestões automáticas -->
+
+        <div id="sugestoes" class="caixa"></div> <!-- Este div será preenchido pelo JS com recomendações de livros -->
 
     </main>
 
-    <footer>
+    <footer> <!-- Rodapé da página -->
         <p>“Sua estante digital, feita com amor por livros.”</p>
 
-        <a href="cadastrar.html" class="botaoFooter">Cadastrar Livro</a>
+        <a href="cadastrar.html" class="botaoFooter">Cadastrar Livro</a> <!-- Botão (link estilizado) que leva para a página de cadastro de livros -->
     </footer>
 
 
-    <script src="js/main.js"></script>
-    <script src="js/index.js"></script>
+    <script src="js/main.js"></script><!-- Arquivo principal com lógicas gerais (localStorage, funções utilitárias etc.) -->
+
+    <script src="js/index.js"></script><!-- Arquivo com funções específicas desta página (montar estante, sugestões, filtros etc.) -->
 
 </body>
 </html>
